@@ -29,6 +29,6 @@
 ## Contact Us
 
 If you have anything to inquire, please mail to <br>
-llntkruber@gmail.com                                   or 
-llntkruber@163.com                                     for areas where access to gmail is limited.
+llntkruber@gmail.com                                   &nbsp;or<br>
+llntkruber@163.com                                     for areas where access to gmail is limited.<br>
 LLNT will give feedback in one week.
