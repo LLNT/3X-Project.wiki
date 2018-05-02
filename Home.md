@@ -4,9 +4,8 @@
 
 * [Overview](#overview)
 
-* [Developer Manual](#developer_manual)
+* [Developer Manual](#developer-manual)
 
-<span id='overview'></span>
 
 ## Overview on 3X Project
 
@@ -38,6 +37,5 @@
 <br>
 <br>
 <br>
-<span id='developer_manual'></span>
 
 ## Developer Manual
