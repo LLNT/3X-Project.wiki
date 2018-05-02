@@ -16,6 +16,7 @@
 3X Project is an open source project developing a tactical role-play game, which is still unamed. 3X Project wiki is a repository both for developers and alpha version players. It would cover knowledge related to both the development and the game.  
 
 ## About the Game
+The developing game (still unamed and will be referred to as **3XG**, 3X Project Game until getting an initial name) is a tactical role-play game (**TRPG**, or **SRPG**) with tile-based maps.
 
 ## Developer Manual
 
