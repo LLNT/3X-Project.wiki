@@ -13,7 +13,7 @@
 
 ## Overview on 3X Project
 
-3X Project is an open source project developing a strategy roleplay game, which is still unamed. 3X Project wiki is a repository both for developers and alpha version players. It would cover knowledge related to both the development and the game.  
+3X Project is an open source project developing a tactical role-play game, which is still unamed. 3X Project wiki is a repository both for developers and alpha version players. It would cover knowledge related to both the development and the game.  
 
 ## About the Game
 
