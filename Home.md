@@ -25,6 +25,7 @@ The developing game (still unamed and will be referred to as **3XG**, 3X Project
 **LLNT** is the main and initial developer of 3X Project, while other developers contribute much to 3X Project. Participation and contribution from community developers are welcome.
 * [Amon]()
 * [Antastsy]()
+* [cu]()
 * [LLNT]()
 * [zhaofeng-shu33]()
 
