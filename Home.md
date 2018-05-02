@@ -6,6 +6,8 @@
 
 * [Developer Manual](#developer-manual)
 
+* [Contributors](#team-and-contributors)
+
 
 ## Overview on 3X Project
 
@@ -13,6 +15,11 @@
 
 ## About the Game
 
-
-
 ## Developer Manual
+
+## Team and Contributors
+
+**LLNT** is the main and initial developer of 3X Project, while other developers contribute much to 3X Project. Participation and contribution from community developers are welcome.
+* [Antastsy]()
+* [LLNT]()
+* [zhaofeng-shu33]()
