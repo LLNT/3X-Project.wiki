@@ -2,11 +2,11 @@
 
 <br>
 
-* [Overview](#1)
+* [Overview](#overview)
 
-* [Developer Manual](#2)
+* [Developer Manual](#developer_manual)
 
-<br id='1'>
+<span id='overview'></span>
 
 ## Overview on 3X Project
 
@@ -20,6 +20,6 @@
 <br>
 <br>
 <br>
-<br id='2'>
+<span id='developer_manual'></span>
 
 ## Developer Manual
