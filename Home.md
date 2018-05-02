@@ -2,7 +2,7 @@
 
 <br>
 
-* [Overview](#overview)
+* [Overview](#overview-on-3x-project)
 
 * [Developer Manual](#developer-manual)
 
@@ -10,32 +10,7 @@
 ## Overview on 3X Project
 
 3X Project is X
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
+
 <br>
 
 ## Developer Manual
