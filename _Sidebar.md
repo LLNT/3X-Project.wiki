@@ -28,3 +28,8 @@
   * [Prologue. The First Battle]()
   * [Chapter 1. Overture of the War]()
 * [Annals]()
+* [Character]()
+
+## [Galleries]()
+* [Artworks]()
+* [Music Gallery]()
