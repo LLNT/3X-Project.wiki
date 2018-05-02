@@ -1,7 +1,5 @@
 # **3X Project**
 
-<br>
-
 * [Overview](#overview-on-3x-project)
 
 * [Developer Manual](#developer-manual)
