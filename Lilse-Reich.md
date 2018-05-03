@@ -1,0 +1,1 @@
+Lilse Empire, a.k.a. Lilse Reich, shortly Lilse, located in the very center of the continent. It has a largest population amongst all five states.
