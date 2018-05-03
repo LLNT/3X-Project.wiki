@@ -4,7 +4,7 @@
 
 * [About the Game](#about-the-game)
 
-* [Developer Manual](#developer-manual)
+* [For Developers](#for-developers)
 
 * [Contributors](#team-and-contributors)
 
@@ -22,7 +22,31 @@ The developing game (still unamed and will be referred to as **3XG**, 3X Project
 
 In brief, **3XG** tells a story about a war happened in a fantastic Medieval-like world, where there were five states. King of *Kruber* ignited a war against *Lilse Empire* and ordered his two sons, *Vasya* and *Yury* to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to *Kingdom of Perisia* but was still hunted by *Kruberian* army. 
 
-## Developer Manual
+## For Developers
+
+### Development Environment
+
+Any environment with [Python 3](https://www.python.org) (any version larger than Python 3.4.0 recommended) is compatible. [PyCharm Community Edition](https://www.jetbrains.com/pycharm/) is used to organize some resources, but is not necessary.
+
+### Requirement
+
+Following modules or plugins are necessary for build and development. Versions shown are the versions the current developer team is applying. However, different versions may also work.
+
+
+* [Python 3.6.1](https://www.python.org)
+* [pyglet 1.3.2](https://bitbucket.org/pyglet/pyglet/wiki/Home)  &nbsp;&nbsp; **1.3.0 also works while 1.3.1 does not work**
+* [cocos2d 0.6.5](https://pypi.org/project/cocos2d/)
+
+
+### Tool Chain
+
+Following tools are used by the current developer team. Versions shown are the versions the team is applying. However, different versions may also work. Minor tools like *Microsoft Paint* and customized minor tools like *csv2json* in the [tools](https://github.com/LLNT/3X-Project/tree/master/tools) directory are not mentioned. Most of the tools are not necessary for every developer.
+
+* [pygame 1.9.3](https://www.pygame.org/news) &nbsp;&nbsp; A python module for 2D game engine.
+* [numpy 1.11.3](http://www.numpy.org/) &nbsp;&nbsp; A python module for mathematical processing.
+* [PyQt5 5.10.1](https://pypi.org/project/PyQt5/) &nbsp;&nbsp; A python module for Qt5 framework.
+* [PyInstaller 3.3.1](http://www.pyinstaller.org/) &nbsp;&nbsp; A python module compressing and releasing python scripts to executables.
+* [Tiled 1.1.1](https://www.mapeditor.org/) &nbsp;&nbsp; A tiled map editor.
 
 
 ## Team and Contributors
