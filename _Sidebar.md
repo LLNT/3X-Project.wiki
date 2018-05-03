@@ -29,7 +29,7 @@
 
 ## [Articles]()
 * [World]()
-  * [Kingdom of Kruber]()
+  * [Kingdom of Kruber](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia)
   * [Lilse Empire]()
   * [Kingdom of Perisia]()
   * [Principality of Vilnus]()
