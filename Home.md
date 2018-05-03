@@ -46,7 +46,7 @@ Following tools are used by the current developer team. Versions shown are the v
 * [NumPy 1.11.3](http://www.numpy.org/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A python module for mathematical processing.
 * [PyQt5 5.10.1](https://pypi.org/project/PyQt5/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A python module for Qt5 framework.
 * [PyInstaller 3.3.1](http://www.pyinstaller.org/) &nbsp;&nbsp; A python module compressing and releasing python scripts to executables.
-* [Tiled 1.1.1](https://www.mapeditor.org/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A tiled map editor.
+* [Tiled 1.1.1](https://www.mapeditor.org/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A tiled map editor.
 
 
 ## Team and Contributors
