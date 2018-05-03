@@ -19,7 +19,8 @@
 The developing game (still unamed and will be referred to as **3XG**, 3X Project Game until getting an initial name) is a [tactical role-playing game (**TRPG**, or **SRPG**)](https://en.wikipedia.org/wiki/Tactical_role-playing_game) with tile-based maps. Generally the game would be played with mouse. It would be compatible on Windows and Linux releases.
 
 ### Start the Game
-`python3 src/main_display.py` or equivalent operations.
+`python3 src/main_display.py` <br> 
+or equivalent operations.
 
 ### Story
 
