@@ -68,6 +68,6 @@ If you have anything to inquire, please mail to <br>
 llntkruber@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; or<br>
 llntkruber@163.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for where access to gmail is limited.<br>
 <br>
-And we also have twitter and instagram account as
+And we also have twitter and instagram account as<br>
 https://twitter.com/LLNT_Kruber<br>
 https://www.instagram.com/llntkruber
