@@ -24,7 +24,7 @@ or equivalent operations.
 
 ### Story
 
-In brief, **3XG** tells a story about a war happened in a fantastic Medieval-like world, where there were five states. King of [*Kruber*](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia) ignited a war against *Lilse Empire* and ordered his two sons, *Vasya* and *Yury* to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to *Kingdom of Perisia* but was still hunted by *Kruberian* army. 
+In brief, **3XG** tells a story about a war happened in a fantastic Medieval-like world, where there were five states. [King]() of [*Kruber*](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia) ignited a war against [*Lilse Empire*](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich) and ordered his two sons, [*Vasya*]() and [*Yury*]() to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to [*Kingdom of Perisia*](https://github.com/LLNT/3X-Project/wiki/Padeshahi-Farsia) but was still hunted by *Kruberian* army. 
 
 ## For Developers
 
