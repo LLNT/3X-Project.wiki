@@ -18,6 +18,9 @@
 ## About the Game
 The developing game (still unamed and will be referred to as **3XG**, 3X Project Game until getting an initial name) is a [tactical role-playing game (**TRPG**, or **SRPG**)](https://en.wikipedia.org/wiki/Tactical_role-playing_game) with tile-based maps. Generally the game would be played with mouse. It would be compatible on Windows and Linux releases.
 
+### Start the Game
+`python3 src/main_display.py` or equivalent operations.
+
 ### Story
 
 In brief, **3XG** tells a story about a war happened in a fantastic Medieval-like world, where there were five states. King of *Kruber* ignited a war against *Lilse Empire* and ordered his two sons, *Vasya* and *Yury* to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to *Kingdom of Perisia* but was still hunted by *Kruberian* army. 
