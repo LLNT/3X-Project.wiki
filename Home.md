@@ -67,3 +67,7 @@ Following tools are used by the current developer team. Versions shown are the v
 If you have anything to inquire, please mail to <br>
 llntkruber@gmail.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; or<br>
 llntkruber@163.com &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; for where access to gmail is limited.<br>
+<br>
+And we also have twitter and instagram account as
+https://twitter.com/LLNT_Kruber<br>
+https://www.instagram.com/llntkruber
