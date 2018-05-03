@@ -34,7 +34,7 @@ Following modules or plugins are necessary for build and development. Versions s
 
 
 * [Python 3.6.1](https://www.python.org)
-* [pyglet 1.3.2](https://bitbucket.org/pyglet/pyglet/wiki/Home)  &nbsp;&nbsp; **1.3.0 also works while 1.3.1 does not work**
+* [Pyglet 1.3.2](https://bitbucket.org/pyglet/pyglet/wiki/Home)  &nbsp;&nbsp; **1.3.0 also works while 1.3.1 does not work**
 * [cocos2d 0.6.5](https://pypi.org/project/cocos2d/)
 
 
@@ -43,7 +43,7 @@ Following modules or plugins are necessary for build and development. Versions s
 Following tools are used by the current developer team. Versions shown are the versions the team is applying. However, different versions may also work. Minor tools like *Microsoft Paint* and customized minor tools like *csv2json* in the [tools](https://github.com/LLNT/3X-Project/tree/master/tools) directory are not mentioned. Most of the tools are not necessary for every developer.
 
 * [pygame 1.9.3](https://www.pygame.org/news) &nbsp;&nbsp; A python module for 2D game engine.
-* [numpy 1.11.3](http://www.numpy.org/) &nbsp;&nbsp; A python module for mathematical processing.
+* [NumPy 1.11.3](http://www.numpy.org/) &nbsp;&nbsp; A python module for mathematical processing.
 * [PyQt5 5.10.1](https://pypi.org/project/PyQt5/) &nbsp;&nbsp; A python module for Qt5 framework.
 * [PyInstaller 3.3.1](http://www.pyinstaller.org/) &nbsp;&nbsp; A python module compressing and releasing python scripts to executables.
 * [Tiled 1.1.1](https://www.mapeditor.org/) &nbsp;&nbsp; A tiled map editor.
