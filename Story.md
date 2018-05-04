@@ -1,0 +1,43 @@
+## Catalogue of chapters
+According to the latest planning, the story of the game involves 34 chapters (1 prologue, 25 regular chapters, 8 extra chapters, marked as x for extra), which includes:
+
+* Prologue. The First Battle
+* Chapter 1. Overture of the War
+* Chapter 2. Sunset to the East
+* Chapter 3. Vasya and Yury
+* Chapter 3x. Ignatius's Mace
+* Chapter 4. Our Sake of Fight
+* Chapter 5. Conditions of Reign
+* Chapter 6. The Liberator
+* Chapter 7. The Desert and the Sea
+* Chapter 7x. A Doomed Separation
+* Chapter 8. What is Jihad
+* Chapter 9. Plague
+* Chapter 10. The Mystic Forest
+* Chapter 11. The Distorted
+* Chapter 12. Power is Justice
+* Chapter 13. Plot under the Warm Light
+* Chapter 13x. Arhaneus's Judgement
+* Chapter 14. Over the Peak
+* Chapter 15. World Revolution
+* Chapter 15x. Isturias's Gemstone
+* Chapter 16. Rotten Empire
+* Chapter 16x. Brunhilde's Rainbow
+* Chapter 17. Cruelty
+* Chapter 17x. Ataturk's Wing
+* Chapter 18. From the Desert to the Steppe
+* Chapter 18x. Ballad in the Wind
+* Chapter 19. Iced Road
+* Chapter 19x. Covenant under Aurora
+* Chapter 20. Medicine
+* Chapter 21. The Eternal City
+* Chapter 21x. May I Save the World
+* Chapter 22. The Clouds of Ignorance
+* Chapter 23. Meet Again and Farewell
+* Chapter 24. Our Hero
+* Chapter 24x. Turn the Destiny
+* Chapter 25. Kruber
+
+## Prologue. The First Battle
+
+## Chapter 1. Overture to the War
