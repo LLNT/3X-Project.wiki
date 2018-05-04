@@ -1,8 +1,8 @@
 ## Catalogue of chapters
 According to the latest planning, the story of the game involves 34 chapters (1 prologue, 25 regular chapters, 8 extra chapters, marked as x for extra), which includes:
 
-* Prologue. The First Battle
-* Chapter 1. Overture of the War
+* [Prologue. The First Battle](https://github.com/LLNT/3X-Project/wiki/Story#prologue-the-first-battle)
+* [Chapter 1. Overture of the War](https://github.com/LLNT/3X-Project/wiki/Story#chapter-1-overture-of-the-war)
 * Chapter 2. Sunset to the East
 * Chapter 3. Vasya and Yury
 * Chapter 3x. Ignatius's Mace
