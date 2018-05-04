@@ -8,7 +8,7 @@
 * [Development Environment]()
   * [Requirement]()
   * [Tool Chain]()
-* [Important Notice]()
+* [Important Notice](https://github.com/LLNT/3X-Project/wiki/Notice)
 * [Documentation]()
   * [Modules]()
   * [Data Description]()
