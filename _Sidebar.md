@@ -41,9 +41,7 @@
   * [Principality of Vilnus]()
   * [Latinia]()
 * [Background]()
-* [Story]()
-  * [Prologue. The First Battle]()
-  * [Chapter 1. Overture of the War]()
+* [Story](https://github.com/LLNT/3X-Project/wiki/Story)
 * [Annals]()
 * [Character]()
 
