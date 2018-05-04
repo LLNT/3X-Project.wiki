@@ -30,6 +30,8 @@
 * [Item]()
 * [Wand]()
 * [Support]()
+* [Event]()
+* [Text]()
 
 ## [Articles]()
 * [World]()
