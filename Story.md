@@ -1,4 +1,4 @@
-## Catalogue of chapters
+## Catalogue of Chapters
 According to the latest planning, the story of the game involves 34 chapters (1 prologue, 25 regular chapters, 8 extra chapters, marked as x for extra), which includes:
 
 * [Prologue. The First Battle](https://github.com/LLNT/3X-Project/wiki/Story#prologue-the-first-battle)
