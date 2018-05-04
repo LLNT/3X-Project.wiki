@@ -2,7 +2,7 @@ This page records all bugs encountered in development.
 
 ## Unhandled Bugs
 
-* DU21 **CRITICAL** "Turn 1 Side 0 Scene Event Conflict"<br>
+* UD21 **CRITICAL** "Turn 1 Side 0 Scene Event Conflict"<br>
   
   > **Description**: When triggering an event with `"Text_type" == "S"` at the very beginning of the first turn, it should behave as "Finish the pre-map scenes -> Map preparation -> Show "Turn 1. Player Phase" -> Play the event -> Player begin to control". However since some maps do not have map preparation, those events are concatenated with pre-map scenes. And after playing those events, a black screen is shown and the game is blocked. Such events including `General Events` and `Turn Events` with `Turn == 1 and Side == 0`.<br>
   > **Category**: Universal Display<br>
@@ -10,7 +10,7 @@ This page records all bugs encountered in development.
   > **First Detected**: 2018/04/03<br>
   > **Reproduce Method**: Modify event "U01001" of map 1 to `Turn == 1`. Play map 1.<br>
 
-* DU12 **HIGH** "Focus Misoperation"<br>
+* UD12 **HIGH** "Focus Misoperation"<br>
   > **Description**: The game window should focus on `pid == "1"` (Yury) or the map leader (according to the map metadata) at the very beginning of the player phase every turn. Meanwhile at the moment that one character finished it's movement, it should focus on that character (even if it has been defeated). It now behaves as it never focuses on `pid == "1"` at the beginning of the player phase.<br>
   > **Category**: Universal Display<br>
   > **Importance**: High, Rank 2<br>
