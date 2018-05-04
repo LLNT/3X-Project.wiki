@@ -1,0 +1,4 @@
+**3X Project** is an open source project.<br>
+**Notice** that we haven't a stable release of the project by now. To try on the latest progress of the project, you must have an environment compatible with Python 3. Versions larger than 3.4.0 are recommended.<br>
+[**Python**](https://www.python.org/) is a powerful but easy to start programming language. To develop Python applications and run Python scripts, you must have a Python environment first. You can also check documentation and FAQs on www.python.org.<br>
+[**Click here**](https://www.python.org/downloads/release/python-365/) to download the executable installer of Python 3.6.5. For Linux, `sudo apt-get install python3` to install the latest Python 3 release.
