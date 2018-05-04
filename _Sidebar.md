@@ -5,10 +5,10 @@
 * [Clone and Build](https://github.com/LLNT/3X-Project/wiki/Getting-Started#clone-and-build)
 
 ## [Developer's Manual]()
+* [Important Notice](https://github.com/LLNT/3X-Project/wiki/Notice)
 * [Development Environment]()
   * [Requirement]()
   * [Tool Chain]()
-* [Important Notice](https://github.com/LLNT/3X-Project/wiki/Notice)
 * [Documentation]()
   * [Modules]()
   * [Data Description]()
