@@ -39,7 +39,7 @@
   * [Lilse Empire](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich)
   * [Kingdom of Perisia](https://github.com/LLNT/3X-Project/wiki/Padeshahi-Farsia)
   * [Principality of Vilnus](https://github.com/LLNT/3X-Project/wiki/Vilnon-Ruhtinaskunta)
-  * [Latinia]()
+  * [Latina](https://github.com/LLNT/3X-Project/wiki/Latina)
 * [Background]()
 * [Story](https://github.com/LLNT/3X-Project/wiki/Story)
 * [Annals]()
