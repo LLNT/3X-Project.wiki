@@ -1,0 +1,1 @@
+**Principality of Vilnus**, a.k.a. **Vilnon Ruhtinaskunta (ᚹᛁᛚᚾᛟᚾ ᚱᚢᚻᛏᛁᚾᚨᛋᚲᚢᚾᛏᚨ)**, shortly **Vilnus(ᚹᛁᛚᚾᚨ)**, is the smallest state in area in the world. It also ranks fourth in population, only beats the fallen [Latinia Empire]().
