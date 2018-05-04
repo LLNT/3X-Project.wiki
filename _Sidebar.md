@@ -6,8 +6,8 @@
 
 ## [Developer's Manual]()
 * [Development Environment]()
+  * [Requirement]()
   * [Tool Chain]()
-  * [Requirements]()
 * [Important Notice]()
 * [Documentation]()
   * [Modules]()
