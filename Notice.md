@@ -1,0 +1,9 @@
+Here records the important notices for developers. In principle, most notices are only for members of LLNT. Important broadcasting notices will be **BOLDED UPPER CASE NOTICED AND STICKED**.<br>
+Generally notes are sorted by time. Latest note will be at top.<br>
+If not special noticed, the regular meeting will be hold at 21:00 every Tuesday and Friday.
+
+***
+
+* **WARNING** The regular meeting which should be hold **2018/05/04-21:00:00**(FRI) is postponed to **2018/05/05-21:00:00**(SAT).
+
+***
