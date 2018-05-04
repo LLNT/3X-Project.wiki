@@ -1,8 +1,8 @@
 ## [Home](https://github.com/LLNT/3X-Project/wiki/Home)
 
-## [Getting Started]()
-* [What is 3X Project]()
-* [Clone and Build]()
+## [Getting Started](https://github.com/LLNT/3X-Project/wiki/Getting-Started)
+* [What is 3X Project](https://github.com/LLNT/3X-Project/wiki/Getting-Started#about-3x-project)
+* [Clone and Build](https://github.com/LLNT/3X-Project/wiki/Getting-Started#clone-and-build)
 
 ## [Developer's Manual]()
 * [Development Environment]()
