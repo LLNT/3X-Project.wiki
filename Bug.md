@@ -1,4 +1,4 @@
-This page records all bugs encountered in development.
+This page records all bugs confronted in development.
 
 ## Unhandled Bugs
 
