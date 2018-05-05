@@ -29,7 +29,13 @@ Following tools are used by the current developer team. Versions shown are the v
 
 ## Documentation
 
-We prepared a great deal of documents as a guide and reference. The documents can split into two main parts. One part is for the logic engine, AI controller and the user interface. That bunch of documents describe the function and usage of the python packages and modules. The other part describe the format and meaning of the data. The data are stored in `data` package and are embedded in json format. Most [events]() and [maps]() are editted as data files. To get further knowledge about the data, you should check pages of [game concepts]() first.<br>
+We prepared a great deal of documents as a guide and reference. The documents can split into two main parts. One part is for the logic engine, AI controller and the user interface. That bunch of documents describe the function and usage of the python packages and modules. The other part describe the format and meaning of the data. The data are stored in `data` package and are embedded in json format. Most [events]() and [maps]() are edited as data files. To get further knowledge about the data, you should check pages of [game concepts]() first.<br>
 
 * [Modules Reference]()
 * [Data Description]()
+
+## Bug List
+
+[A particular page](https://github.com/LLNT/3X-Project/wiki/Bug) is used to record bugs detected and their detail information. It guides system developer to handle the bugs and to monitor the system health of the application.<br>
+Bugs are classified into five ranks according to the importance. They are **FATAL** bug (rank 0), **CRITICAL** bug (rank 1), **HIGH** importance bug (rank 2), **MEDIUM** importance bug (rank 3), **LOW** importance bug (rank 4). Fatal bugs may result in the fail of the application.<br>
+The bug list is verified and edited by LLNT. If other developer or contributor detects any bugs, the bugs should be reported as an **issue** of [the repository](https://github.com/LLNT/3X-Project/issues).
