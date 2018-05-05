@@ -26,3 +26,10 @@ Following tools are used by the current developer team. Versions shown are the v
 * [PyQt5 5.10.1](https://pypi.org/project/PyQt5/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A python module for Qt5 framework.
 * [PyInstaller 3.3.1](http://www.pyinstaller.org/) &nbsp;&nbsp; A python module compressing and releasing python scripts to executables.
 * [Tiled 1.1.1](https://www.mapeditor.org/) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A tiled map editor.
+
+## Documentation
+
+We prepared a great deal of documents as a guide and reference. The documents can split into two main parts. One part is for the logic engine, AI controller and the user interface. That bunch of documents describe the function and usage of the python packages and modules. The other part describe the format and meaning of the data. The data are stored in `data` package and are embedded in json format. Most [events]() and [maps]() are editted as data files. To get further knowledge about the data, you should check pages of [game concepts]() first.<br>
+
+* [Modules Reference]()
+* [Data Description]()
