@@ -4,6 +4,10 @@ If not special noticed, the regular meeting will be hold at 21:00 every Tuesday 
 
 ***
 
+* **WARNING** The regular meeting which should be hold **2018/05/08-21:00:00**(TUE) is postponed to **2018/05/09-21:00:00**(WED).
+
+***
+
 * **WARNING** The regular meeting which should be hold **2018/05/04-21:00:00**(FRI) is postponed to **2018/05/05-21:00:00**(SAT).
 
 ***
