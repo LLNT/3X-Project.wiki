@@ -20,8 +20,6 @@
 
 ## [Game Concepts]()
 * [Map]()
-  * [Prologue. The First Battle]()
-  * [Chapter 1. Overture of the War]()
 * [Character]()
 * [Skill]()
 * [Battle]()
