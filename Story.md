@@ -29,7 +29,7 @@ According to the latest planning, the story of the game involves 34 chapters (1 
 * Chapter 18x. Ballad in the Wind
 * Chapter 19. Iced Road
 * Chapter 19x. Covenant under Aurora
-* Chapter 20. Medicine
+* Chapter 20. Cure
 * Chapter 21. The Eternal City
 * Chapter 21x. May I Save the World
 * Chapter 22. The Clouds of Ignorance
