@@ -47,7 +47,7 @@ We haven't presented a stable release yet. For history of developing project, pl
 ## Development Calendar
 Features of the active sprint are shown here. Click [here](https://github.com/LLNT/3X-Project/wiki/Development-Calendar) for the full development calendar.
 
-###Sprint 18.5.9
+### Sprint 18.5.9
 * Fix UD21
 * AutoEndTurn Switch
 * Enemy&Ally Phase Banner
