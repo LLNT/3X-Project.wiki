@@ -19,7 +19,7 @@
 * [Development Calendar](https://github.com/LLNT/3X-Project/wiki/Development-Calendar)
 
 ## [Game Concepts]()
-* [Map]()
+* [Map](https://github.com/LLNT/3X-Project/wiki/Map)
 * [Character]()
 * [Skill]()
 * [Battle]()
