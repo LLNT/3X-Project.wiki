@@ -38,4 +38,20 @@ We prepared a great deal of documents as a guide and reference. The documents ca
 
 [A particular page](https://github.com/LLNT/3X-Project/wiki/Bug) is used to record bugs detected and their detail information. It guides system developer to handle the bugs and to monitor the system health of the application.<br>
 Bugs are classified into five ranks according to the importance. They are **FATAL** bug (rank 0), **CRITICAL** bug (rank 1), **HIGH** importance bug (rank 2), **MEDIUM** importance bug (rank 3), **LOW** importance bug (rank 4). Fatal bugs may result in the fail of the application.<br>
-The bug list is verified and edited by LLNT. If other developer or contributor detects any bugs, the bugs should be reported as an **issue** of [the repository](https://github.com/LLNT/3X-Project/issues).
+The bug list is verified and edited by LLNT. If other developer or contributor detects any bugs, the bugs should be reported as an [**issue** of the repository](https://github.com/LLNT/3X-Project/issues).
+
+## Version History
+We haven't presented a stable release yet. For history of developing project, please check the [commits](https://github.com/LLNT/3X-Project/commits/master) of the project repository.<br>
+[This page is reserved for release versions](https://github.com/LLNT/3X-Project/wiki/Version-History).
+
+## Development Calendar
+Features of the active sprint are shown here. Click [here](https://github.com/LLNT/3X-Project/wiki/Development-Calendar) for the full development calendar.
+
+###Sprint 18.5.9
+* Fix UD21
+* AutoEndTurn Switch
+* Enemy&Ally Phase Banner
+* Attack Range
+* HP Gauge Style
+* Highlight Style
+* On Selection Style
