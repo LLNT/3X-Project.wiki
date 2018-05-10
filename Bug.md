@@ -10,15 +10,19 @@ This page records all bugs confronted in development.
   > **First Detected**: 2018/04/03<br>
   > **Reproduce Method**: Modify event "U01001" of map 1 to `Turn == 1`. Play map 010.<br>
 
+## Fixed Bugs
+
+
 * UD12 **HIGH** "Focus Misoperation"<br>
   > **Description**: The game window should focus on `pid == "1"` (Yury) or the map leader (according to the map metadata) at the very beginning of the player phase every turn. Meanwhile at the moment that one character finished it's movement, it should focus on that character (even if it has been defeated). It now behaves as it never focuses on `pid == "1"` at the beginning of the player phase.<br>
   > **Category**: Universal Display<br>
   > **Importance**: High, Rank 2<br>
   > **First Detected**: 2018/03/02<br>
   > **Reproduce Method**: Play any map. Wait for the end of TURN 1 and it will not focus on Yury at the beginning of TURN 2.
-
-
-## Fixed Bugs
+  > **Reason**: Line 320 from `display_item/arena.py`. Function duplicated. `display_item.arena.Arena._callback(self)` duplicated and should be renamed.<br>
+  > **Correction**: Line 320-323 from `display_item/arena.py` removed and relaced by line 314-317 with the function renamed as `display_item.arena.Arena._callbk(self,**kwargs)`.
+  > **Version Modified**: Git commit [41dd320a85fb4784c9be83a59371fbf9da94586c](https://github.com/LLNT/3X-Project/commit/41dd320a85fb4784c9be83a59371fbf9da94586c).<br>
+  > **Tested**: 2018/05/10-21:00:18<br>
 
 * LA11 **CRITICAL** "Ally Attack One Another"<br>
   
