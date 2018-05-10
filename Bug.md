@@ -18,9 +18,9 @@ This page records all bugs confronted in development.
   > **Category**: Universal Display<br>
   > **Importance**: High, Rank 2<br>
   > **First Detected**: 2018/03/02<br>
-  > **Reproduce Method**: Play any map. Wait for the end of TURN 1 and it will not focus on Yury at the beginning of TURN 2.
+  > **Reproduce Method**: Play any map. Wait for the end of TURN 1 and it will not focus on Yury at the beginning of TURN 2.<br>
   > **Reason**: Line 320 from `display_item/arena.py`. Function duplicated. `display_item.arena.Arena._callback(self)` duplicated and should be renamed.<br>
-  > **Correction**: Line 320-323 from `display_item/arena.py` removed and relaced by line 314-317 with the function renamed as `display_item.arena.Arena._callbk(self,**kwargs)`.
+  > **Correction**: Line 320-323 from `display_item/arena.py` removed and relaced by line 314-317 with the function renamed as `display_item.arena.Arena._callbk(self,**kwargs)`.<br>
   > **Version Modified**: Git commit [41dd320a85fb4784c9be83a59371fbf9da94586c](https://github.com/LLNT/3X-Project/commit/41dd320a85fb4784c9be83a59371fbf9da94586c).<br>
   > **Tested**: 2018/05/10-21:00:18<br>
 
