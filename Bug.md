@@ -2,14 +2,6 @@ This page records all bugs confronted in development.
 
 ## Unhandled Bugs
 
-* LA11 **CRITICAL** "Ally Attack One Another"<br>
-  
-  > **Description**: Ally character may attack another ally character. Normally, AI controller for ally character will only output the command to attack enemy character. What interesting is, ally characters will not attack one another if there aren't an enemy in their range.<br>
-  > **Category**: Local AI (Map 010)<br>
-  > **Importance**: Critical, Rank 1<br>
-  > **First Detected**: 2018/05/10<br>
-  > **Reproduce Method**: Play map 010 and wait for Ally Phase of TURN 3. Check the behaviour of the ally characters.<br>
-
 * UD21 **CRITICAL** "Turn 1 Side 0 Scene Event Conflict"<br>
   
   > **Description**: When triggering an event with `"Text_type" == "S"` at the very beginning of the first turn, it should behave as "Finish the pre-map scenes -> Map preparation -> Show "Turn 1. Player Phase" -> Play the event -> Player begin to control". However since some maps do not have map preparation, those events are concatenated with pre-map scenes. And after playing those events, a black screen is shown and the game is blocked. Such events including `General Events` and `Turn Events` with `Turn == 1 and Side == 0`.<br>
@@ -27,3 +19,15 @@ This page records all bugs confronted in development.
 
 
 ## Fixed Bugs
+
+* LA11 **CRITICAL** "Ally Attack One Another"<br>
+  
+  > **Description**: Ally character may attack another ally character. Normally, AI controller for ally character will only output the command to attack enemy character. What interesting is, ally characters will not attack one another if there aren't an enemy in their range.<br>
+  > **Category**: Local AI (Map 010)<br>
+  > **Importance**: Critical, Rank 1<br>
+  > **First Detected**: 2018/05/10<br>
+  > **Reproduce Method**: Play map 010 and wait for Ally Phase of TURN 3. Check the behaviour of the ally characters.<br>
+  > **Reason**: Line 505 from `map_controller.py`. In the function `map_controller.Main.find_attackable(self,pid,pos)` which is called by `ai_controller.AI_Controller.individual_movement(self,_valid,_invalid,_ally,_enemy,_map,_person_to_move)` and then `map_controller.Main.get_attack_target(self,pid,valid)` to find all possible attackable targets if the route to the destination of pursuit is blocked, the character from alliance must be filtered. The filter statement is <br> `if (self.person_container.controller[p] % 2 == self.person_container.controller[pid] %2) : \n continue`<br>. It was mistaken as `(self.person_container.controller[p] % 2 == self.person_container.controller[pid])`.
+  > **Correction**: Modify line 505 from `map_controller.py` as `if (self.person_container.controller[p]%2==self.person_container.controller[pid]%2):`.
+  > **Version Modified**: Git commit [166ae587e33610cd4d8aa5334395a81d2a5ad07f](https://github.com/LLNT/3X-Project/commit/166ae587e33610cd4d8aa5334395a81d2a5ad07f).
+  > **Tested**: 2018/05/10-16:24:13
