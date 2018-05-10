@@ -20,7 +20,7 @@
 
 ## [Game Concepts]()
 * [Map](https://github.com/LLNT/3X-Project/wiki/Map)
-* [Character]()
+* [Person]()
 * [Skill]()
 * [Battle]()
 * [Class]()
