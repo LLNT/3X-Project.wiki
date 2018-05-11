@@ -31,7 +31,7 @@ Following tools are used by the current developer team. Versions shown are the v
 
 We prepared a great deal of documents as a guide and reference. The documents can split into two main parts. One part is for the logic engine, AI controller and the user interface. That bunch of documents describe the function and usage of the python packages and modules. The other part describe the format and meaning of the data. The data are stored in `data` package and are embedded in json format. Most [events]() and [maps]() are edited as data files. To get further knowledge about the data, you should check pages for [game concepts]() first.<br>
 
-* [Modules Reference]()
+* [Modules Reference](https://github.com/LLNT/3X-Project/wiki/Module-Reference)
 * [Data Description]()
 
 ## Bug List
