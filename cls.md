@@ -19,7 +19,7 @@ A class whose member containes objects of every "Class" as a dict.
 
 | Member | Type | Description | Example |
 | - | - | - | - |
-| cls_bank | Dict[str,Cls] | dict mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
+| cls_bank | Dict[str,Cls] | mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
 
 > `__init__()` Default constructor. <br>
 > `__init__(self,data)` Constructor using a data object to fill the dict. <br>
