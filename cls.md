@@ -11,8 +11,10 @@ A class representing one particular "Class" (see game concepts). <br>
 | cls_skills | List[str] | "class" skill | ["Prayer","Continue"] |
 | ability_limit | Dict[str,int] | ability limit of the "class" | {"MHP":60,"STR":20,...} |
 
-> `__init__()` Default constructor. <br>
-> `__init__(name,weapon_rank,group,skills,ability_limit)` Constructor. Fill the members.<br>
+* **`__init__()`** <br>
+> Default constructor. <br>
+* **`__init__(name,weapon_rank,group,skills,ability_limit)`**<br> 
+> Constructor. Fill the members.<br>
 
 ## `class ClsBank`
 A class whose member containes objects of every "Class" as a dict.
@@ -21,8 +23,10 @@ A class whose member containes objects of every "Class" as a dict.
 | - | - | - | - |
 | cls_bank | Dict[str,Cls] | mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
 
-> `__init__()` Default constructor. <br>
-> `__init__(self,typenamlist,weapon_ranks,cls_group,skills,ability_limit)` Constructor. Fill the dict.<br>
+* **`__init__()`** <br>
+> Default constructor. <br>
+* **`__init__(self,typenamlist,weapon_ranks,cls_group,skills,ability_limit)`**<br>
+> Constructor. Fill the dict.<br>
 
 ## `class Main`
 A wrapper to get the ClsBank object.
@@ -31,5 +35,7 @@ A wrapper to get the ClsBank object.
 | - | - | - | - |
 | cls_bank | Dict[str,Cls] | the same thing as `ClsBank.cls_bank` | {"Lord":Cls()} |
 
-> `__init__()` Default constructor. <br>
-> `__init__(self,data)` Constructor. Get a ClsBank object from a data object. Check the `data` module.<br>
+* **`__init__()`**<br>
+> Default constructor. <br>
+* **`__init__(self,data)`** <br>
+> Constructor. Get a ClsBank object from a data object. Check the `data` module.<br>
