@@ -12,4 +12,4 @@ The source files of 3X Project all locate in `src` directory. The following is t
 ## Interface
 
 * ![](https://docs.python.org/3/_static/py.png) audio
-* ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Wikibooks-logo-en-noslogan.svg/24px-Wikibooks-logo-en-noslogan.svg.png) display_item
+* ![](https://raw.githubusercontent.com/LLNT/3X-Project/master/img/shelf.png) display_item
