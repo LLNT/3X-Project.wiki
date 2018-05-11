@@ -10,7 +10,7 @@
   * [Requirement](https://github.com/LLNT/3X-Project/wiki/Developer's-Manual#requirement)
   * [Tool Chain](https://github.com/LLNT/3X-Project/wiki/Developer's-Manual#tool-chain)
 * [Documentation](https://github.com/LLNT/3X-Project/wiki/Developer's-Manual#documentation)
-  * [Modules]()
+  * [Modules](https://github.com/LLNT/3X-Project/wiki/Module-Reference)
   * [Data Description]()
 * [Bug List](https://github.com/LLNT/3X-Project/wiki/Bug)
   * [Unhandled Bugs](https://github.com/LLNT/3X-Project/wiki/Bug#unhandled-bugs)
