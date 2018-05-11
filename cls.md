@@ -22,4 +22,14 @@ A class whose member containes objects of every "Class" as a dict.
 | cls_bank | Dict[str,Cls] | mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
 
 > `__init__()` Default constructor. <br>
-> `__init__(self,data)` Constructor using a data object to fill the dict. <br>
+> `__init__(self,typenamlist,weapon_ranks,cls_group,skills,ability_limit)` Constructor. Fill the dict.<br>
+
+## `class Main`
+A wrapper to get the ClsBank object.
+
+| Member | Type | Description | Example |
+| - | - | - | - |
+| cls_bank | Dict[str,Cls] | the same thing as `ClsBank.cls_bank` | {"Lord":Cls()} |
+
+> `__init__()` Default constructor. <br>
+> `__init__(self,data)` Constructor. Get a ClsBank object from a data object. Check the `data` module.<br>
