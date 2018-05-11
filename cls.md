@@ -11,5 +11,15 @@ A class representing one particular "Class" (see game concepts). <br>
 | cls_skills | List[str] | "class" skill | ["Prayer","Continue"] |
 | ability_limit | Dict[str,int] | ability limit of the "class" | {"MHP":60,"STR":20,...} |
 
-> `__init__()`<br>
-> `__init__(name,weapon_rank,group,skills,ability_limit)`<br>
+> `__init__()` Default constructor. <br>
+> `__init__(name,weapon_rank,group,skills,ability_limit)` Constructor. Fill the members.<br>
+
+## `class ClsBank`
+A class whose member containes objects of every "Class" as a dict.
+
+| Member | Type | Description | Example |
+| - | - | - | - |
+| cls_bank | Dict[str,Cls] | dict mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
+
+> `__init__()` Default constructor. <br>
+> `__init__(self,data)` Constructor using a data object to fill the dict. <br>
