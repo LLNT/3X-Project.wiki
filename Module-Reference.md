@@ -2,7 +2,7 @@ The source files of 3X Project all locate in `src` directory. The following is t
 
 ## Logic
 
-* ![](https://docs.python.org/3/_static/py.png) cls
+* ![](https://docs.python.org/3/_static/py.png) [cls](https://github.com/LLNT/3X-Project/wiki/cls)
 * ![](https://docs.python.org/3/_static/py.png) data_loader
 
 ## AI
