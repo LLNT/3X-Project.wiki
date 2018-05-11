@@ -33,6 +33,7 @@
 * [Text]()
 
 ## [Articles]()
+* [The Lost Books]()
 * [World]()
   * [Kingdom of Kruber](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia)
   * [Lilse Empire](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich)
