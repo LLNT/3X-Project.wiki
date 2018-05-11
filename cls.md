@@ -38,4 +38,4 @@ A wrapper to get the ClsBank object.
 * **`__init__()`**<br>
 > Default constructor. <br>
 * **`__init__(self,data)`** <br>
-> Constructor. Get a ClsBank object from a data object. Check the `data` module.<br>
+> Constructor. Get a ClsBank object from a data object. Check the `data_loader` module.<br>
