@@ -13,10 +13,10 @@
 
 ## Overview on 3X Project
 
-3X Project is an open source project developing a [tactical role-playing game](https://en.wikipedia.org/wiki/Tactical_role-playing_game), which is still unamed. The project is mainly based on [Python 3](https://www.python.org), which we applied to build a brand new and customized logic engine and user interface. 3X Project wiki is a repository both for developers and alpha version players. It would cover knowledge related to both the development and the game.  
+3X Project is an open source project developing a [tactical role-playing game](https://en.wikipedia.org/wiki/Tactical_role-playing_game), temporarily named * **The Lost Books** *. The project is mainly based on [Python 3](https://www.python.org), which we applied to build a brand new and customized logic engine and user interface. 3X Project wiki is a repository both for developers and alpha version players. It would cover knowledge related to both the development and the game (* **The Lost Books** *).  
 
 ## About the Game
-The developing game (still unamed and will be referred to as **3XG**, 3X Project Game until getting an initial name) is a [tactical role-playing game (**TRPG**, or **SRPG**)](https://en.wikipedia.org/wiki/Tactical_role-playing_game) with tile-based maps. Generally the game would be played with mouse. It would be compatible on Windows and Linux releases.
+The developing game (* **The Lost Books** *) is a [tactical role-playing game (**TRPG**, or **SRPG**)](https://en.wikipedia.org/wiki/Tactical_role-playing_game) with tile-based maps. Generally the game would be played with mouse. It would be compatible on Windows and Linux releases.
 
 ### Start the Game
 `python3 src/main_display.py` <br> 
@@ -24,7 +24,7 @@ or equivalent operations.
 
 ### Story
 
-In brief, **3XG** tells a story about a war happened in a fantastic Medieval-like world, where there were five states. [<dfn title="Nestor Mirkovich">King</dfn>]() of [<dfn title="Korolevstvo Kruberia">*Kruber*</dfn>](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia) ignited a war against [<dfn title="Lilse Reich">*Lilse Empire*</dfn>](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich) and ordered his two sons, [<dfn title="Vasili Nestorovich">*Vasya*</dfn>]() and [<dfn title="Georgy Nestorovich">*Yury*</dfn>]() to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to [<dfn title="Padeshahi Farsia">*Kingdom of Perisia*</dfn>](https://github.com/LLNT/3X-Project/wiki/Padeshahi-Farsia) but was still hunted by *Kruberian* army. 
+In brief, * **The Lost Books** * tells a story about a war happened in a fantastic Medieval-like world, where there were five states. [<dfn title="Nestor Mirkovich">King</dfn>]() of [<dfn title="Korolevstvo Kruberia">*Kruber*</dfn>](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia) ignited a war against [<dfn title="Lilse Reich">*Lilse Empire*</dfn>](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich) and ordered his two sons, [<dfn title="Vasili Nestorovich">*Vasya*</dfn>]() and [<dfn title="Georgy Nestorovich">*Yury*</dfn>]() to lead troop. During a battle against *Lilse* army, *Yury* heard that his father, the *Kruberian* king passed away accidentally. *Vasya* succeeded to the throne and attacked *Yury's* troop. *Yury* fled to [<dfn title="Padeshahi Farsia">*Kingdom of Perisia*</dfn>](https://github.com/LLNT/3X-Project/wiki/Padeshahi-Farsia) but was still hunted by *Kruberian* army. 
 
 ## For Developers
 
