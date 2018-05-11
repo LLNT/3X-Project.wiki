@@ -2,13 +2,32 @@ This page records all bugs confronted in development.
 
 ## Unhandled Bugs
 
+
+* UD40 **FATAL** "Ally Phase Blocked"<br>
+  
+  > **Description**: If there are no ally characters on the map and the enemies finish their phase, the game blocks before showing the banner of "Ally Phase". Normally, it should have an idle ally phase and turn to player phase. It will not be blocked if there are no enemy characters too. Otherwise, a player phase followed by an idle enemy phase and an idle ally phase will not be blocked.<br>
+  > **Category**: Universal Display<br>
+  > **Importance**: Fatal, Rank 0<br>
+  > **First Detected**: 2018/05/11<br>
+  > **Reproduce Method**: Play map 010. Wait for the end of Enemy Phase of TURN 1.<br>
+
 * UD21 **CRITICAL** "Turn 1 Side 0 Scene Event Conflict"<br>
   
   > **Description**: When triggering an event with `"Text_type" == "S"` at the very beginning of the first turn, it should behave as "Finish the pre-map scenes -> Map preparation -> Show "Turn 1. Player Phase" -> Play the event -> Player begin to control". However since some maps do not have map preparation, those events are concatenated with pre-map scenes. And after playing those events, a black screen is shown and the game is blocked. Such events including `General Events` and `Turn Events` with `Turn == 1 and Side == 0`.<br>
   > **Category**: Universal Display<br>
   > **Importance**: Critical, Rank 1<br>
   > **First Detected**: 2018/04/03<br>
-  > **Reproduce Method**: Modify event "U01001" of map 1 to `Turn == 1`. Play map 010.<br>
+  > **Reproduce Method**: Modify event "U01001" of map 010 to `Turn == 1`. Play map 010.<br>
+
+
+* UD34 **LOW** "Covered Highlight"<br>
+  
+  > **Description**: The move range of a selected character should be highlighted. However when the move range includes some varied blocks, the varied blocks are not highlighted.<br>
+  > **Category**: Universal Display<br>
+  > **Importance**: Low, Rank 4<br>
+  > **First Detected**: 2018/05/11<br>
+  > **Reproduce Method**: Open the first door of map 000. Select someone whose move range covers that block.<br>
+
 
 ## Fixed Bugs
 
