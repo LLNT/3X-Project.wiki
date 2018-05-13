@@ -3,11 +3,11 @@ This page records the main sprints of program development. Features are listed a
 ## Sprint 18.5.11
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
-| Banner Ignore Idle Phase | 1h | - | cxy | 2018/05/14-00:00:00 | 2018/05/12-19:01:50 | Pass |
-| Individual Attack Range | 1h | - | cxy | 2018/05/15-20:00:00 | - | - |
-| HP Gauge Style | 6h | - | cxy | 2018/05/15-20:00:00 | 2018/05/12-21:15:30 | + Vertical Crack |
-| On Selection Style | 30min | - | cxy | 2018/05/15-20:00:00 | 2018/05/12-19:01:50 | Pass |
-| Grid Highlight Style | 2h | - | cxy | 2018/05/15-20:00:00 | - | - |
+| Banner Ignore Idle Phase | 1h | 1h | cxy | 2018/05/14-00:00:00 | 2018/05/12-19:01:50 | Pass |
+| Individual Attack Range | 1h | 1h | cxy | 2018/05/15-20:00:00 | - | - |
+| HP Gauge Style | 6h | 6h | cxy | 2018/05/15-20:00:00 | 2018/05/12-21:15:30 | + Vertical Crack |
+| On Selection Style | 30min | 1h | cxy | 2018/05/15-20:00:00 | 2018/05/12-19:01:50 | Pass |
+| Grid Highlight Style | 2h | 3h17min | cxy | 2018/05/15-20:00:00 | - | - |
 
 ## Sprint 18.5.9 (Closed)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
