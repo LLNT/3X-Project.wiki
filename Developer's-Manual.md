@@ -47,9 +47,8 @@ We haven't presented a stable release yet. For history of developing project, pl
 ## Development Calendar
 Features of the active sprint are shown here. Click [here](https://github.com/LLNT/3X-Project/wiki/Development-Calendar) for the full development calendar.
 
-### Sprint 18.5.11
-* Banner Ignore Idle Phase
-* Individual Attack Range
-* HP Gauge Style
-* On Selection Style
-* Grid Highlight Style
+### Sprint 18.5.15
+* Independent Move Range Calculation
+* Attack Operation Adjust
+* Attack Object Selection Style
+* Cursor Style
