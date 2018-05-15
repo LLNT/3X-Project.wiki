@@ -11,6 +11,10 @@ This page records all bugs confronted in development.
   > **Reproduce Method**: Modify event "U01001" of map 010 to `Turn == 1`. Play map 010.<br>
 
 
+
+
+## Fixed Bugs
+
 * UD34 **LOW** "Covered Highlight"<br>
   
   > **Description**: The move range of a selected character should be highlighted. However when the move range includes some varied blocks, the varied blocks are not highlighted.<br>
@@ -18,9 +22,10 @@ This page records all bugs confronted in development.
   > **Importance**: Low, Rank 4<br>
   > **First Detected**: 2018/05/11<br>
   > **Reproduce Method**: Open the first door of map 000. Select someone whose move range covers that block.<br>
-
-
-## Fixed Bugs
+  > **Reason**:<br>
+  > **Correction**:<br>
+  > **Version Modified**:Git commit [6b5e3c2e94161b15e378b04f21e10125d84ff549](https://github.com/LLNT/3X-Project/commit/6b5e3c2e94161b15e378b04f21e10125d84ff549).<br>
+  > **Tested**: 2018/05/15-18:45:36<br>
 
 * UD40 **FATAL** "Ally Phase Blocked"<br>
   
