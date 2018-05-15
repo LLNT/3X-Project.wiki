@@ -1,5 +1,13 @@
 This page records the main sprints of program development. Features are listed and should be finished within the due time.
 
+## Sprint 18.5.15
+| Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
+| - | - | - | - | - | - | - |
+| Independent Move Range Calculation | 1h | - | nxz | 2018/05/17-00:00:00 | - | - |
+| Attack Operation Adjust | 8h | - | cxy | 2018/05/18-20:00:00 | - | - |
+| Attack Object Selection Style | 2h | - | cxy | 2018/05/18-20:00:00 | - | - |
+| Cursor Style | 1h | - | cxy | 2018/05/18-20:00:00 | - | - |
+
 ## Sprint 18.5.11
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
