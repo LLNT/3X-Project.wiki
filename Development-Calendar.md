@@ -8,7 +8,7 @@ This page records the main sprints of program development. Features are listed a
 | Attack Object Selection Style | 2h | - | cxy | 2018/05/18-20:00:00 | - | - |
 | Cursor Style | 1h | - | cxy | 2018/05/18-20:00:00 | - | - |
 
-## Sprint 18.5.11
+## Sprint 18.5.11 (Closed)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
 | Banner Ignore Idle Phase | 1h | 1h | cxy | 2018/05/14-00:00:00 | 2018/05/13-23:01:50 | Pass |
