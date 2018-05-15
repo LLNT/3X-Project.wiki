@@ -2,6 +2,11 @@ Here records the important notices for developers. In principle, most notices ar
 Generally notes are sorted by time. Latest note will be at top.<br>
 If not special noticed, the regular meeting will be hold at 21:00 every Tuesday and Friday.
 
+
+***
+
+* **WARNING** The regular meeting will be hold **2018/05/15-21:00:00**(TUE).
+
 ***
 
 * **WARNING** The regular meeting which should be hold **2018/05/11-21:00:00**(FRI) is postponed to **2018/05/11-22:00:00**(FRI).
