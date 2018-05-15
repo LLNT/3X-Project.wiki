@@ -2,15 +2,6 @@ This page records all bugs confronted in development.
 
 ## Unhandled Bugs
 
-
-* UD40 **FATAL** "Ally Phase Blocked"<br>
-  
-  > **Description**: If there are no ally characters on the map and the enemies finish their phase, the game blocks before showing the banner of "Ally Phase". Normally, it should have an idle ally phase and turn to player phase. It will not be blocked if there are no enemy characters too. Otherwise, a player phase followed by an idle enemy phase and an idle ally phase will not be blocked.<br>
-  > **Category**: Universal Display<br>
-  > **Importance**: Fatal, Rank 0<br>
-  > **First Detected**: 2018/05/11<br>
-  > **Reproduce Method**: Play map 010. Wait for the end of Enemy Phase of TURN 1.<br>
-
 * UD21 **CRITICAL** "Turn 1 Side 0 Scene Event Conflict"<br>
   
   > **Description**: When triggering an event with `"Text_type" == "S"` at the very beginning of the first turn, it should behave as "Finish the pre-map scenes -> Map preparation -> Show "Turn 1. Player Phase" -> Play the event -> Player begin to control". However since some maps do not have map preparation, those events are concatenated with pre-map scenes. And after playing those events, a black screen is shown and the game is blocked. Such events including `General Events` and `Turn Events` with `Turn == 1 and Side == 0`.<br>
@@ -31,6 +22,17 @@ This page records all bugs confronted in development.
 
 ## Fixed Bugs
 
+* UD40 **FATAL** "Ally Phase Blocked"<br>
+  
+  > **Description**: If there are no ally characters on the map and the enemies finish their phase, the game blocks before showing the banner of "Ally Phase". Normally, it should have an idle ally phase and turn to player phase. It will not be blocked if there are no enemy characters too. Otherwise, a player phase followed by an idle enemy phase and an idle ally phase will not be blocked.<br>
+  > **Category**: Universal Display<br>
+  > **Importance**: Fatal, Rank 0<br>
+  > **First Detected**: 2018/05/11<br>
+  > **Reproduce Method**: Play map 010. Wait for the end of Enemy Phase of TURN 1.<br>
+  > **Reason**:<br>
+  > **Correction**:<br>
+  > **Version Modified**:Git commit [000df846ad7655e4e2af7a69d6ffa6d81c4dbd67](https://github.com/LLNT/3X-Project/commit/000df846ad7655e4e2af7a69d6ffa6d81c4dbd67).<br>
+  > **Tested**: 2018/05/15-14:04:35<br>
 
 * UD12 **HIGH** "Focus Misoperation"<br>
   > **Description**: The game window should focus on `pid == "1"` (Yury) or the map leader (according to the map metadata) at the very beginning of the player phase every turn. Meanwhile at the moment that one character finished it's movement, it should focus on that character (even if it has been defeated). It now behaves as it never focuses on `pid == "1"` at the beginning of the player phase.<br>
