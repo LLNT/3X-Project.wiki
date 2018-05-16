@@ -3,7 +3,7 @@ This page records the main sprints of program development. Features are listed a
 ## Sprint 18.5.15
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
-| Independent Move Range Calculation | 1h | - | nxz | 2018/05/17-00:00:00 | - | - |
+| Independent Move Range Calculation | 1h | 1h | nxz | 2018/05/17-00:00:00 | 2018/05/16-01:37:04 | - |
 | Move Operation Adjust | 8h | - | cxy | 2018/05/18-20:00:00 | - | - |
 | Cursor Style | 1h | - | cxy | 2018/05/18-20:00:00 | - | - |
 | Collective Attack Range | 1h | - | cxy | 2018/05/18-20:00:00 | - | - |
