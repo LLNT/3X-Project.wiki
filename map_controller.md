@@ -22,4 +22,12 @@ A class representing one map (see game concepts), containing the status and cont
 > Default constructor. <br>
 * **`__init__(terrain_map,person_container,glb,reconstruct_log=[],eventlist={},pre=[],after=[],pic="",scene="",title="",leader="1")`**<br> 
 > Constructor. Fill the members. `turn` and `controller` are set both 0.<br>
+* **`unstable_valid_grid(pid)`**<br>
+> Given a pid existing in the person container. Returns a list contain grid tuples, which the person can go across in one turn but not stay in because of the occupation of person of same side.<br>
+* **`move_and_attack_range(pid)`**<br>
+> Given a pid existing in the person container. Returns a triplet. *[0]* is a list of grid tuples, which the person can reach in one turn including the unstable grids occupied by person of same side. *[1]* is a set of grid tuples, which the person can attack in one turn even if he must attack from an unstable grid. *[2]* is a list of grid tuples, which are included in [1] but not in [0].
+* **`collective_range()`**<br>
+> Returns a set of grid tuples, which is the union of the attack range of all enemies, including those must be attacked from an unstable grid occupied by a person of same side.
+* **`send_mapstate()`**<br>
+> Behaves differently according to `self.controller`. When `self.controller==0`: returns a quadruple. *[0]* "valid" is a dict hashed by pid which the player can move right now, and valued by another dict which has grid tuples as keys, representing all the positions the person can move to and stay in one turn, and the value is a list of grid tuples, which is the nearest route. *[1]* "invalid" is a similar dict to [0], whose keys are the pids of the player's moved people, and the values are dicts with unique key, representing their current position. *[2]* "ally" and *[3]* "enemy" are similar dicts, whose keys are people of ally and enemy, and the values show where they can reach and stay in one turn, excluding the positions occupied by person of same side. If `self.controller==1` or `self.controller==2`: returns a tuple. *[0]* is a similar dict "valid" to the mentioned valid dict but with different controller. *[1]* is a list of command given by `ai_controller.AI_Controller`. It is a list with various length. Basically it would be a singleton of 'E', a quadruple led by 'M', or a sextuple led by 'A'.
 
