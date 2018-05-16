@@ -49,6 +49,6 @@ Features of the active sprint are shown here. Click [here](https://github.com/LL
 
 ### Sprint 18.5.15
 * Independent Move Range Calculation
-* Attack Operation Adjust
-* Attack Object Selection Style
+* Move Operation Adjust
+* Collective Attack Range
 * Cursor Style
