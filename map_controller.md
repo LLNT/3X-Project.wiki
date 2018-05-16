@@ -20,29 +20,6 @@ A class representing one map (see game concepts), containing the status and cont
 
 * **`__init__()`** <br>
 > Default constructor. <br>
-* **`__init__(name,weapon_rank,group,skills,ability_limit)`**<br> 
-> Constructor. Fill the members.<br>
+* **`__init__(terrain_map,person_container,glb,reconstruct_log=[],eventlist={},pre=[],after=[],pic="",scene="",title="",leader="1")`**<br> 
+> Constructor. Fill the members. `turn` and `controller` are set both 0.<br>
 
-## `class ClsBank`
-A class whose member containes objects of every "Class" as a dict.
-
-| Member | Type | Description | Example |
-| - | - | - | - |
-| cls_bank | Dict[str,Cls] | mapping name to the Cls object | {"Lord":Cls("Lord",wp_rank,"Infantry",skills,abl_limit)} |
-
-* **`__init__()`** <br>
-> Default constructor. <br>
-* **`__init__(self,typenamlist,weapon_ranks,cls_group,skills,ability_limit)`**<br>
-> Constructor. Fill the dict.<br>
-
-## `class Main`
-A wrapper to get the ClsBank object.
-
-| Member | Type | Description | Example |
-| - | - | - | - |
-| cls_bank | Dict[str,Cls] | the same thing as `ClsBank.cls_bank` | {"Lord":Cls()} |
-
-* **`__init__()`**<br>
-> Default constructor. <br>
-* **`__init__(self,data)`** <br>
-> Constructor. Get a ClsBank object from a data object. Check the `data_loader` module.<br>
