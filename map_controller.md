@@ -30,4 +30,15 @@ A class representing one map (see game concepts), containing the status and cont
 > Returns a set of grid tuples, which is the union of the attack range of all enemies, including those must be attacked from an unstable grid occupied by a person of same side.
 * **`send_mapstate()`**<br>
 > Behaves differently according to `self.controller`. When `self.controller==0`: returns a quadruple. **[0]** "valid" is a dict hashed by pid which the player can move right now, and valued by another dict which has grid tuples as keys, representing all the positions the person can move to and stay in one turn, and the value is a list of grid tuples, which is the nearest route. **[1]** "invalid" is a similar dict to [0], whose keys are the pids of the player's moved people, and the values are dicts with unique key, representing their current position. **[2]** "ally" and **[3]** "enemy" are similar dicts, whose keys are people of ally and enemy, and the values show where they can reach and stay in one turn, excluding the positions occupied by person of same side. If `self.controller==1` or `self.controller==2`: returns a tuple. **[0]** is a similar dict "valid" to the mentioned valid dict but with different controller. **[1]** is a list of command given by `ai_controller.AI_Controller`. It is a list with various length. Basically it would be a singleton of "E", a quadruple led by "M", or a sextuple led by "A".
+* **`reset_state(cont)`**<br>
+> Given a controller of 0, 1 or 2. Reset the movable state of people of that controller.
+* **`drive_map()`**<br>
+> Drive the map automatically from turn 0 to turn 5. Controllers take turn to move. Not in fact used in the game and cannot work since the lack of player's simulator.
+* **`ai_turn(arena)`**<br>
+> Given the display arena of the game. To analysis and perform one command from AI controller. Return the control to the display arena if AI ends its turn. Not in fact used but its duplication `self.ai_turn2(arena)` used. Cannot work since the lack of processor of command led by "A".
+* **`take_turn(arena)`**<br>
+> Given the display arena of the game. Divide the control to either AI or player according to `self.controller`. Not in fact used. The corresponding function is moved to the module `display_item.arena`
+* **`ai_turn2(arena)`**<br>
+> The duplication of `self.ai_turn(arena)`. The actually working function.
+
 
