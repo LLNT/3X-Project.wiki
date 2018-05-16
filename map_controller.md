@@ -37,8 +37,14 @@ A class representing one map (see game concepts), containing the status and cont
 * **`ai_turn(arena)`**<br>
 > Given the display arena of the game. To analysis and perform one command from AI controller. Return the control to the display arena if AI ends its turn. Not in fact used but its duplication `self.ai_turn2(arena)` used. Cannot work since the lack of processor of command led by "A".
 * **`take_turn(arena)`**<br>
-> Given the display arena of the game. Divide the control to either AI or player according to `self.controller`. Not in fact used. The corresponding function is moved to the module `display_item.arena`
+> Given the display arena of the game. Divide the control to either AI or player according to `self.controller`. Not in fact used. The corresponding method is moved to the module `display_item.arena`.
 * **`ai_turn2(arena)`**<br>
-> The duplication of `self.ai_turn(arena)`. The actually working function.
+> The duplication of `self.ai_turn(arena)`. The actually working method.
+* **`attackable(weapon)`**<br>
+> Given a str of name of an item's type like "Lance" or "Usable". Returns `True` if it is a type which can be used to battle, i.e., in the list of `["Sword","Lance","Axe","Bow","Light","Dark","Wind","Fire","Thunder"]`. A too simplified method to check whether an item is applicable for battle, thus not in fact used.
+* **`can_support(pid,pos)`**<br>
+> Given a pid existing in the person container and a grid tuple where the person would move to. Check whether the corresponding person can promote his support level with anyone located strictly close to his destination position. Returns a dict with keys of pids of the available objects to promote support level, and the values are the objects' position represented by grid tuple. Generally the method would only be used to check the support object of people whose `controller==0`, meaning that the result would decide whether to show "Support" item in the movement menu or not.
+* **`build_support(pid1,pid2)`**<br>
+> Given two pids existing in the person container. Generally their controller are both 0 (the player) and that pair must be verified by `self.can_support(pid,pos)`. Their support level would be promoted by 1. Returns a list of dicts of "Text" with `type=="S"`. That is the conversation between the pair which have been promoted. If the conversation is not found from the data, returns an empty list. 
 
 
