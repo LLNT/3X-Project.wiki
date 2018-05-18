@@ -9,7 +9,7 @@ This page records the main sprints of program development. Features are listed a
 | Mini Map | 6h | - | cxy | 2018/05/22-20:00:00 | - | - |
 
 
-## Sprint 18.5.15 (Lagged)
+## Sprint 18.5.15 (Closed)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
 | Independent Move Range Calculation | 1h | 1h | nxz | 2018/05/17-00:00:00 | 2018/05/16-01:37:04 | - |
