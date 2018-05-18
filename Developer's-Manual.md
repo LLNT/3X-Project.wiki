@@ -47,8 +47,8 @@ We haven't presented a stable release yet. For history of developing project, pl
 ## Development Calendar
 Features of the active sprint are shown here. Click [here](https://github.com/LLNT/3X-Project/wiki/Development-Calendar) for the full development calendar.
 
-### Sprint 18.5.15
-* Independent Move Range Calculation
-* Move Operation Adjust
-* Collective Attack Range
-* Cursor Style
+### Sprint 18.5.19
+* Move Operation Adjust (Lagged) 
+* Collective Attack Range (Lagged) 
+* Status Page
+* Mini Map 
