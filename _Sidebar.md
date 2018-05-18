@@ -42,7 +42,7 @@
   * [Latina](https://github.com/LLNT/3X-Project/wiki/Latina)
 * [Background]()
 * [Story](https://github.com/LLNT/3X-Project/wiki/Story)
-* [Annals]()
+* [Annals](https://github.com/LLNT/3X-Project/wiki/Annals)
 * [Character]()
 
 ## [Galleries]()
