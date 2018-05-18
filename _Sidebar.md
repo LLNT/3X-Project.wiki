@@ -43,7 +43,7 @@
 * [Background]()
 * [Story](https://github.com/LLNT/3X-Project/wiki/Story)
 * [Annals](https://github.com/LLNT/3X-Project/wiki/Annals)
-* [Character]()
+* [Character](https://github.com/LLNT/3X-Project/wiki/Characters)
 
 ## [Galleries]()
 * [Artworks]()
