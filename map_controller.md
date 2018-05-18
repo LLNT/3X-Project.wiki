@@ -17,10 +17,11 @@ A class representing one map (see game concepts), containing the status and cont
 | title | str | title of the chapter which the map belongs to | "Chapter 1. Overture of the War" |
 | reconstruct_log | List[Dict[]] | queue of the map reconstructions performed | [{"M":1,"N":1,"Anchor_X":8,...},...] |
 | leader | str | the leader's pid of player side who would be focused to | "1" |
+| vic | str | the description of the victory condition of the map | "Seize the Throne" |
 
 * **`__init__()`** <br>
 > Default constructor. <br>
-* **`__init__(terrain_map,person_container,glb,reconstruct_log=[],eventlist={},pre=[],after=[],pic="",scene="",title="",leader="1")`**<br> 
+* **`__init__(terrain_map,person_container,glb,reconstruct_log=[],eventlist={},pre=[],after=[],pic="",scene="",title="",leader="1",vic="")`**<br> 
 > Constructor. Fill the members. `turn` and `controller` are set both 0.<br>
 * **`unstable_valid_grid(pid)`**<br>
 > Given a pid existing in the person container. **Returns** a list contain grid tuples, which the person can go across in one turn but not stay in because of the occupation of person of same side.<br>
