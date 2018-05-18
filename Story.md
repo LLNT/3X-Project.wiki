@@ -39,5 +39,6 @@ According to the latest planning, the story of the game involves 34 chapters (1 
 * Chapter 25. Kruber
 
 ## Prologue. The First Battle
+Roughly a thousand years after the Great Chaos and the founding of five states, [*Lilse Empire*](https://github.com/LLNT/3X-Project/wiki/Lilse-Reich) closed the border to [*Kingdom of Kruber*](https://github.com/LLNT/3X-Project/wiki/Korolevstvo-Kruberia), and prohibited the entrance and exit of merchants. A group of Kruberian merchants have been put into prison in a Lilse border castle, *Aalburg*. Prince *Georgy Nestorovich (Yury)*, the second son of Kruberian King *Nestor Mirkovich* is sent to Aalburg to negotiate with Lilse under the royal edict. *Yury* and his royal guard, *Tatiana Maximovna (Tanya)* decide to sneak into the castle in the night before the execution of the Kruberian merchants. Secret agent *Lavrenty Pavlovich (Lavrik)* joins Yury's troop to help unlock gates of the castle.
 
 ## Chapter 1. Overture to the War
