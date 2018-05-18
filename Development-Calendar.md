@@ -3,8 +3,8 @@ This page records the main sprints of program development. Features are listed a
 ## Sprint 18.5.18
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
-| Move Operation Adjust (Lagged) | 8h | - | cxy | 2018/05/20-00:00:00 | - | - |
-| Collective Attack Range (Lagged) | 1h | - | cxy | 2018/05/20-00:00:00 | - | - |
+| Move Operation Adjust (Lagged) | 8h | 1h | cxy | 2018/05/20-00:00:00 | 2018/05/20-22:44:46 | Pass |
+| Collective Attack Range (Lagged) | 1h | 10min | cxy | 2018/05/20-00:00:00 | 2018/05/20-22:58:35 | Pass |
 | Status Page | 2h | - | cxy | 2018/05/22-20:00:00 | - | - |
 | Mini Map | 6h | - | cxy | 2018/05/22-20:00:00 | - | - |
 
