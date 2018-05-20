@@ -18,8 +18,8 @@
 ## About the Game
 The developing game (_**The Lost Books**_) is a [tactical role-playing game (**TRPG**, or **SRPG**)](https://en.wikipedia.org/wiki/Tactical_role-playing_game) with tile-based maps. Generally the game would be played with mouse. It would be compatible on Windows and Linux releases.
 
-### Start the Game
-`python3 src/main_display.py` <br> 
+### Setup
+`python3 main.py` <br> 
 or equivalent operations.
 
 ### Story
