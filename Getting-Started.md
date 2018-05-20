@@ -18,5 +18,5 @@ For further information of the construction and function of the application and 
 [The master repository](https://github.com/LLNT/3X-Project) of 3X Project belongs to **LLNT**.<br>
 You can get a copy of the project by `git clone https://github.com/LLNT/3X-Project.git`.<br>
 Or directly [download the zip archive](https://github.com/LLNT/3X-Project/archive/master.zip).<br>
-Run your bash or terminal under 3X-Project directory, or chdir to 3X-Project directory. Then use Python 3 interpreter to run `src/main_display.py`, as:<br>
-`python src/main_display.py` or `python3 src/main_display.py`.
+Run your bash or terminal under 3X-Project directory, or chdir to 3X-Project directory. Then use Python 3 interpreter to run `main.py`, as:<br>
+`python main.py` or `python3 main.py`.
