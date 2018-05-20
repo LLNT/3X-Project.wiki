@@ -54,3 +54,5 @@
 * Domitia
 
 ## Character List Categorized by Class
+
+## Character List Categorized by Debut Chapter
