@@ -18,7 +18,7 @@
 * **3128 A.u.p, 9b.R.** Fall of Bulgara. Death of dictator Gerland Merius. Lucitanian central government collapsed.
 * **The Same Year** Battle of Trivitus, Draca army was defeated by Arhaneus Latinus. Domitia left Draca army and started to follow Arhaneus Latinus. Lucitanian forces began to pledge to Arhaneus in Trivitus.
 * **3130 A.u.p, 7b.R.** Negotiation between Parthian government and Draca. Governor Ataturk Darius was prisoned by Agrippa.
-* **The Same Year** Ignatius Kruberius finished in Militia Academia of Orientia Lucitania (MCOL) and joined Lucitanian army of far east.
+* **The Same Year** Ignatius Kruberius finished in Militia Academia of Orientia Lucitania (MCOL) and joined ECUSAL.
 * **3131 A.u.p, 6b.R.** Ataturk fled from Parthian prison and Agrippa followed him. They reached Antarius and started the Antaria provisional government.
 * **The Same Year** Isturias started the Apostle's Mission in Bamberg. Lucia helped him. Many villages in northern Lucitania sheltered.
 
