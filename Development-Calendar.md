@@ -1,11 +1,18 @@
 This page records the main sprints of program development. Features are listed and should be finished within the due time.
 
-## Sprint 18.5.18
+
+## Sprint 18.5.22 
+| Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
+| - | - | - | - | - | - | - |
+| Status Page show Side | 2h | - | cxy | 2018/05/26-00:00:00 | - | - |
+| Simplified Battle 1 HIT/MISS | 8h | - | cxy | 2018/05/26-00:00:00 | - | - |
+
+## Sprint 18.5.18 (Lagged)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
 | Move Operation Adjust (Lagged) | 8h | 1h | cxy | 2018/05/20-00:00:00 | 2018/05/18-22:44:46 | Pass |
 | Collective Attack Range (Lagged) | 1h | 10min | cxy | 2018/05/20-00:00:00 | 2018/05/18-22:58:35 | Pass |
-| Status Page | 2h | - | cxy | 2018/05/22-20:00:00 | - | - |
+| Status Page | 2h | - | cxy | 2018/05/22-20:00:00 | Lag | - |
 | Mini Map | 6h | 2h | cxy | 2018/05/22-20:00:00 | 2018/05/20-20:37:31 | Pass |
 
 
