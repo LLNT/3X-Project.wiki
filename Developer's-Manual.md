@@ -47,8 +47,6 @@ We haven't presented a stable release yet. For history of developing project, pl
 ## Development Calendar
 Features of the active sprint are shown here. Click [here](https://github.com/LLNT/3X-Project/wiki/Development-Calendar) for the full development calendar.
 
-### Sprint 18.5.19
-* Move Operation Adjust (Lagged) 
-* Collective Attack Range (Lagged) 
-* Status Page
-* Mini Map 
+### Sprint 18.5.22
+* Status Page show Side
+* Simplified Battle 1 HIT/MISS
