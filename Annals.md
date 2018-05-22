@@ -1,4 +1,5 @@
 ## Early Annals
+* **3098 A.u.p, 37b.R.** Birth of Arhaneus Latinus in Bulgara (August.15th).
 * **3104 A.u.p, 33b.R.** Birth of Ataturk Darius in Fahrangia (May.19th).
 * **3108 A.u.p, 29b.R.** Death of Professor Predraig Aurelius.
 * **3109 A.u.p, 28b.R.** Evelyn Aurelius and Gerland Merius's discovery of Seruvia Ruins and Auxilla.
@@ -14,6 +15,10 @@
 * **3121 A.u.p, 16b.R.** Fall of Theutonia. Cologna government collapsed.
 * **The Same Year** The founding of ECUSAL, the Lucitanian special troop against Draca.
 * **3127 A.u.p, 10b.R.** Lucia found Isturias in Lilse village. 
+* **3128 A.u.p, 9b.R.** Fall of Bulgara. Death of dictator Gerland Merius. Lucitanian central government collapsed.
+* **The Same Year** Battle of Trivitus, Draca army was defeated by Arhaneus Latinus. Domitia left Draca army and started to follow Arhaneus Latinus.
+* **3130 A.u.p, 7b.R.** Negotiation between Parthian government and Draca. Governor Ataturk Darius was prisoned by Agrippa.
+* **The Same Year** Ignatius Kruberius finished in Militia Academia of Orientia Lucitania (MCOL) and joined Lucitanian army of far east.
 
  
 
