@@ -5,4 +5,4 @@ Note that LV, HP, LUK, BLD, MOV, CRY ability limits are same to all classes.
 ## General Table of Classes
 | Name | Group | Skills | MHP | STR | MGC | SPD | SKL | DEF | RES | Promotion | WP Rank |
 | - | - | - | - | - | - | - | - | - | - | - | - |
-| Lord | Infantry | / | 60 | 20 | 10 | 20 | 20 | 20 | 20 | 20 | ->Lord Knight | SW:1 |
+| Lord | Infantry | / | 60 | 20 | 10 | 20 | 20 | 20 | 20 | ->Lord Knight | SW:1 |
