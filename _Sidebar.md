@@ -23,7 +23,7 @@
 * [Person]()
 * [Skill]()
 * [Battle]()
-* [Class]()
+* [Class](https://github.com/LLNT/3X-Project/wiki/Class)
   * [Class Group]()
 * [Terrain]()
 * [Item]()
