@@ -1,0 +1,8 @@
+## Note of **_Class_**
+**Class** is a game concept denoting the type of a unit (person) in a map. Should be distinguished with the classes in the modules.<br>
+Note that LV, HP, LUK, BLD, MOV, CRY ability limits are same to all classes.
+
+## General Table of Classes
+| Name | Group | Skills | MHP | STR | MGC | SPD | SKL | DEF | RES | Promotion | WP Rank |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| Lord | Infantry | / | 60 | 20 | 10 | 20 | 20 | 20 | 20 | 20 | ->Lord Knight | SW:1 |
