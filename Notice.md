@@ -2,6 +2,21 @@ Here records the important notices for developers. In principle, most notices ar
 Generally notes are sorted by time. Latest note will be at top.<br>
 If not special noticed, the regular meeting will be hold at 21:00 every Tuesday and Friday.
 
+***
+
+* **CRITICAL** An offline meeting will be hold **2018/05/26-11:00:00**(SAT) at Caobao Rd. Office.
+
+***
+
+* **WARNING** The regular meeting which should be hold **2018/05/25-21:00:00**(FRI) is cancelled due to the offline meeting.
+
+***
+
+* **WARNING** The regular meeting will be hold **2018/05/22-21:00:00**(TUE).
+
+***
+
+* **WARNING** The regular meeting will be hold **2018/05/18-21:00:00**(FRI).
 
 ***
 
