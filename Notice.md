@@ -4,6 +4,9 @@ If not special noticed, the regular meeting will be hold at 21:00 every Tuesday 
 
 ***
 
+* **WARNING** The regular meeting will be hold **2018/05/29-21:00:00**(TUE).
+***
+
 * **CRITICAL** An offline meeting will be hold **2018/05/26-11:00:00**(SAT) at Caobao Rd. Office.
 
 ***
