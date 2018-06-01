@@ -1,10 +1,10 @@
 This page records the main sprints of program development. Features are listed and should be finished within the due time.
 
-## Sprint 18.5.26 
+## Sprint 18.5.26 (Lagged till 2018/06/05)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
 | - | - | - | - | - | - | - |
-| Status Page show Side (Lagged)| 2h | - | cxy | 2018/05/29-20:00:00 | - | - |
-| Simplified Battle | 12h | - | cxy | 2018/05/29-20:00:00 | - | - |
+| Status Page show Side (Lagged)| 2h | - | cxy | 2018/06/05-20:00:00 | - | - |
+| Simplified Battle | 12h | - | cxy | 2018/06/05-20:00:00 | - | - |
 
 ## Sprint 18.5.22 (Lagged)
 | Feature | Proposed Duration | Actual Duration | Developer | Due Time | Finished | Test Report |
